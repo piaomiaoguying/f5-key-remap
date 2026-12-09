@@ -1,0 +1,30 @@
+{
+  "title": "F5 Dictation to fn+a",
+  "rules": [
+    {
+      "description": "F5 dictation key -> fn+a (WeType AI recorder)",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f5",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to": [
+            { "key_code": "a", "modifiers": ["fn"] }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "consumer_key_code": "dictation",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to": [
+            { "key_code": "a", "modifiers": ["fn"] }
+          ]
+        }
+      ]
+    }
+  ]
+}
